@@ -218,14 +218,6 @@ Based on the testing results, the following improvements are recommended:
 - Validate share functionality and handle empty-state navigation properly
 - Perform a regression pass after defect fixes
 
-## What I Would Test Next
-
-- API and response validation for booking and profile update endpoints
-- Network throttling and unstable connectivity scenarios (2G/3G packet loss simulation)
-- Crash and ANR validation using logcat during media upload and navigation transitions
-- Deep-link and back-stack behavior across appointment detail and history routes
-- Focused regression suite for previously failed and blocked areas once test data/roles are provided
-
 ## Included Artifacts
 
 This repository includes anonymized QA documentation such as:
